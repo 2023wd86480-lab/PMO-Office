@@ -1,0 +1,20 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: PMO Office Inventory Management
+Project Manager: Jangam Prakash
+
+OBJECTIVES:
+1. Maintain centralized inventory records.
+2. Track project assets and their availability.
+3. Improve collaboration between distributed teams.
+4. Maintain version history using Git.
+
+PROJECT ACTIVITIES:
+1. Create GitHub repository.
+2. Initialize inventory tracking.
+3. Clone repository to local VM.
+4. Update inventory records.
+5. Commit and push changes to GitHub.
+
+PROJECT STATUS:
+Planning Phase
